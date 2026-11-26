@@ -1,0 +1,10 @@
+{
+  "project": "SafePlate",
+  "title": "Cold Chain Audit",
+  "sector": "Food Safety",
+  "subject": "storage unit",
+  "metric": "Temperature",
+  "unit": "Celsius",
+  "threshold": 5,
+  "sample": "Cold Room 1"
+}
